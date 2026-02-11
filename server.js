@@ -19,7 +19,7 @@ const corsOptions = {
     
     // List of allowed origins
     const allowedOrigins = [
-      'https://frontend-mqf3.vercel.app',
+      'https://onepage-frontend.vercel.app',
       'http://localhost:3000',
       'http://localhost:3001',
       /^https:\/\/frontend-.*\.vercel\.app$/, // Allow all Vercel preview deployments
